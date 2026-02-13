@@ -1,0 +1,25 @@
+{
+  "name": "mcp-chromadb-server",
+  "version": "1.0.0",
+  "description": "A server that queries a local ChromaDb instance for relevant documents to aid copilot requests.",
+  "type": "module",
+  "bin": {
+    "mcp-chromadb-server": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "chromadb": "^3.3.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "typescript": "^5.3.3"
+  },
+  "author": "",
+  "license": "ISC"
+}
